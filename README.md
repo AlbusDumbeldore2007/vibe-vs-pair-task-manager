@@ -13,32 +13,31 @@ You will be building a standalone Task Manager. You must strictly follow the req
 
 ## Live Deployments
 
-- Vibe version: ADD YOUR LINK HERE
-- Pair version: ADD YOUR LINK HERE
+- Vibe version: https://vibe-version.lovable.app
+- Pair version: https://vocal-bienenstitch-c8a334.netlify.app
 
 ## Comparison Table
 
-Fill out the following table after completing both versions:
-
-| Dimension | Vibe Version | Pair Version |
-| :--- | :--- | :--- |
-| **Speed** | | |
-| **Control** | | |
-| **Code Quality** | | |
-| **Explainability** | | |
-| **Editability** | | |
+| Dimension      | Vibe Version (ChatGPT) | Pair Version (Cursor) | Verdict |
+|----------------|------------------------|------------------------|---------|
+| Speed          | Very fast for generating initial code and features | Fast, with more interactive coding and iteration | Vibe |
+| Control        | Good control through prompts, but requires careful instructions | Higher control because changes are made directly in the codebase | Pair |
+| Code Quality   | Good, but output needs careful review and testing | More consistent because changes can be reviewed and refined while coding | Pair |
+| Explainability | Strong explanations when asked to explain the generated code | Good explanations alongside the code and changes | Vibe |
+| Editability    | Easy to generate or modify code through prompts | Very easy to edit and refine code directly in the project | Pair |
 
 ## When I Would Use Each Tool
 
-- 
-- 
+**Vibe coding tool for:** Rapid prototyping — because ChatGPT helped me generate the initial solution quickly.
+
+**AI pair programming for:** Code refinement and debugging — because Cursor gave me more direct control over edits in the project.
 
 ## Tools Used
 
-- **Vibe tool used:** 
-- **Pair tool used:** 
+- **Vibe tool used: Lovable** 
+- **Pair tool used: Cursor** 
 
 ## How to Submit
 
-1. **PR Link:** [Insert your Pull Request link here]
+1. **PR Link:** https://github.com/AlbusDumbeldore2007/vibe-vs-pair-task-manager/pull/1
 2. **Video Link:** [Insert your Loom or recorded demo link here]

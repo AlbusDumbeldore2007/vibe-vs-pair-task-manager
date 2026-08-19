@@ -40,4 +40,4 @@ You will be building a standalone Task Manager. You must strictly follow the req
 ## How to Submit
 
 1. **PR Link:** https://github.com/AlbusDumbeldore2007/vibe-vs-pair-task-manager/pull/1
-2. **Video Link:** [Insert your Loom or recorded demo link here]
+2. **Video Link:** https://drive.google.com/file/d/1o-z-IXylsiP6ExB_zALZSgWZR4uLWO27/view?usp=sharing
